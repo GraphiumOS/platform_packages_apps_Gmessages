@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- MMS PDUs downloaded or sent by the MMS service (see mms/MmsDownloader.kt). -->
+    <cache-path name="mms" path="mms/" />
+</paths>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="message_bubble_padding_horizontal">16dp</dimen>
+    <dimen name="message_bubble_padding_vertical">8dp</dimen>
+    <dimen name="message_list_padding">8dp</dimen>
+    <dimen name="corner_radius_pill">100dp</dimen>
+    <dimen name="corner_large">20dp</dimen>
+    <dimen name="corner_small">4dp</dimen>
+</resources>

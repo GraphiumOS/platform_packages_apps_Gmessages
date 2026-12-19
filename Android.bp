@@ -1,0 +1,74 @@
+// GraphiumOS Gmessages (com.graphium.messages), built from source.
+// Soong port of the Android Studio project that vendor/graphium ships as the
+// prebuilt G_messages. Installed to system_ext: it uses platform APIs, which product apps
+// may not (PRODUCT_ENFORCE_PRODUCT_PARTITION_INTERFACE). Included by
+// vendor/graphium/config/common.mk.
+
+android_app {
+    name: "Gmessages",
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java",
+        "src_gen/**/*.java",
+    ],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    platform_apis: true,
+    system_ext_specific: true,
+    min_sdk_version: "24",
+    target_sdk_version: "36",
+
+    overrides: [
+        "Messaging",
+        "G_messages",
+    ],
+
+    // Same as the Android Studio build (isMinifyEnabled = false).
+    optimize: {
+        enabled: false,
+    },
+
+    kotlincflags: [
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3Api",
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3ExpressiveApi",
+        "-opt-in=androidx.compose.foundation.ExperimentalFoundationApi",
+        "-opt-in=androidx.compose.foundation.layout.ExperimentalLayoutApi",
+    ],
+
+    static_libs: [
+        "androidx.core_core-ktx",
+        "androidx.appcompat_appcompat",
+        "com.google.android.material_material",
+        "androidx.activity_activity-ktx",
+        "androidx.activity_activity-compose",
+        "androidx.compose.animation_animation",
+        "androidx.compose.animation_animation-core",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material-icons-extended",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.ui_ui-graphics",
+        "androidx.lifecycle_lifecycle-viewmodel-ktx",
+        "androidx.lifecycle_lifecycle-livedata-ktx",
+        "androidx.lifecycle_lifecycle-runtime-ktx",
+        "androidx.lifecycle_lifecycle-runtime-compose",
+        "androidx-constraintlayout_constraintlayout",
+        "androidx.recyclerview_recyclerview",
+        "androidx.annotation_annotation",
+        "kotlinx-coroutines-android",
+    ],
+
+    required: [
+        "sysconfig_gmessages",
+    ],
+}
+
+prebuilt_etc {
+    name: "sysconfig_gmessages",
+    src: "sysconfig_com.graphium.messages.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+    system_ext_specific: true,
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle elevation shadow -->
+    <path
+        android:fillColor="#1A1B3B8C"
+        android:pathData="M39,33h30c5.52,0 10,4.48 10,10v20c0,5.52 -4.48,10 -10,10H44l-11,8c-1.5,1.1 -3.5,0 -3.5,-1.8V43C29.5,37.48 33.48,33 39,33z" />
+
+    <!-- Elevated Crisp White Speech Bubble -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M39,31h30c5.52,0 10,4.48 10,10v20c0,5.52 -4.48,10 -10,10H44l-11,8c-1.5,1.1 -3.5,0 -3.5,-1.8V41C29.5,35.48 33.48,31 39,31z" />
+
+    <!-- Message Lines -->
+    <path
+        android:fillColor="#FF2B5CE6"
+        android:pathData="M40,42h28c1.66,0 3,1.34 3,3v0c0,1.66 -1.34,3 -3,3H40c-1.66,0 -3,-1.34 -3,-3v0C37,43.34 38.34,42 40,42z" />
+    <path
+        android:fillColor="#FF5B82F6"
+        android:pathData="M40,51h21c1.66,0 3,1.34 3,3v0c0,1.66 -1.34,3 -3,3H40c-1.66,0 -3,-1.34 -3,-3v0C37,52.34 38.34,51 40,51z" />
+    <path
+        android:fillColor="#FFD4DEF7"
+        android:pathData="M40,60h13c1.66,0 3,1.34 3,3v0c0,1.66 -1.34,3 -3,3H40c-1.66,0 -3,-1.34 -3,-3v0C37,61.34 38.34,60 40,60z" />
+</vector>

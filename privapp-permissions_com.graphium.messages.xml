@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <!-- Nothing: everything Messages needs is granted by the SMS role or is a normal
+         permission. -->
+    <privapp-permissions package="com.graphium.messages">
+    </privapp-permissions>
+</permissions>
